@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16372d">
+  <title>ecoMATCH – Umweltgutachten und Kartierungen</title>
+  <meta name="description" content="Finden Sie Fachleute für Umweltgutachten und Kartierungen oder entdecken Sie passende Aufträge in Ihrer Region.">
+  <link rel="preload" href="fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="hills.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body data-time="morgen">
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16.1 16.1 5 5"/></symbol>
+    <symbol id="work" viewBox="0 0 24 24"><rect x="2.25" y="6.8" width="19.5" height="14" rx="2.5"/><path d="M8 6.8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.8M2.5 12q9.5 4 19 0M12 12.5v3"/></symbol>
+    <symbol id="user" viewBox="0 0 24 24"><circle cx="9.5" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6v1M19 7v6m-3-3h6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 8.5 7 7 7-7"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="3.5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8z" fill="currentColor"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M8 8c-3.5.6-6 2-6 4s2.5 3.4 6 4M16 8c3.5.6 6 2 6 4 0 2.6-4.5 4.5-10 4.5M9 4 9 10M15 4V10M12 3v18"/></symbol>
+    <symbol id="sunrise" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 1 1 12 0M12 2v4M3 8l2 2m16-2-2 2M9 5l3-3 3 3"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9 9 0 0 1 10 3.1a9 9 0 1 0 10.9 10.9Z"/></symbol>
+    <symbol id="loud" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5zM15 9q3 3 0 6M18 5q7 7 0 14"/></symbol>
+    <symbol id="mute" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5zM16 9l6 6M16 15l6-6"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6"/></symbol>
+    <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3M2 12h20"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="7"/><path d="M12 6v4"/></symbol>
+    <symbol id="bird" viewBox="0 0 24 24"><path d="M3 20c4-3 4-10 10-10 0-5 5-7 7-3l2 1-3 1c0 5-4 9-10 9l-6 2Zm4-2 6-5m-2 5v3m5-13h.1"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M20 3C14 7 5 3 4 13c-1 8 10 9 14 2 2-4 2-9 2-12ZM2 22l13-12"/></symbol>
+    <symbol id="bat" viewBox="0 0 24 24"><path d="M2 5q5-1 8 6l.3-4L12 9l1.7-2 .3 4q3-7 8-6-2 5 0 9-5-1-6 3-3-1-4 3-1-4-4-3-1-4-6-3 2-4 0-9Z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#fachgebiete">Zum Inhalt</a>
+  <header>
+    <a class="brand" href="#start" aria-label="ecoMATCH Startseite"><img alt="ecoMATCH" width="1920" height="1080" src="ecoMATCH_Logo_weiss.png"></a>
+    <nav id="nav" aria-label="Hauptmenü">
+      <a href="#fachgebiete">Fachgebiete</a>
+      <a href="#ablauf">So funktioniert’s</a>
+      <a href="#netzwerk">Netzwerk</a>
+      <a href="#perspektiven">Für wen?</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="right">
+      <button class="start" data-open="start"><svg aria-hidden="true"><use href="#user"/></svg>Jetzt starten</button>
+      <button class="menu" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="start" aria-label="ecoMATCH">
+      <div id="cinematic">
+        <div class="vista">
+          <div class="landscape">
+            <div class="world">
+              <img class="hills" alt="" src="hills.webp" fetchpriority="high" width="1672" height="941">
+              <canvas id="wind" aria-hidden="true"></canvas>
+            </div>
+          </div>
+          <div class="shade"></div>
+          <div class="points">
+            <button class="spot field" data-focus="0" aria-label="Windpark erkunden"><svg aria-hidden="true"><use href="#plus"/></svg><span>Windpark</span></button>
+            <button class="spot wood" data-focus="1" aria-label="Wald erkunden"><svg aria-hidden="true"><use href="#plus"/></svg><span>Wald</span></button>
+          </div>
+        </div>
+        <div class="copy">
+          <h1>Gutachter finden.<br>Projekte starten.</h1>
+          <p>ecoMATCH verbindet Sie mit Fachleuten für Umweltgutachten und Kartierungen in Ihrer Region.</p>
+          <div class="actions">
+            <button class="primary" data-open="client"><svg><use href="#search"/></svg>Gutachter finden</button>
+            <button class="secondary" data-open="expert"><svg><use href="#work"/></svg>Aufträge finden</button>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="time" role="group" aria-label="Tageszeit">
+            <button data-time="morgen" aria-label="Morgen" title="Morgen" aria-pressed="true"><svg aria-hidden="true"><use href="#sunrise"/></svg></button>
+            <button data-time="tag" aria-label="Tag" title="Tag" aria-pressed="false"><svg aria-hidden="true"><use href="#sun"/></svg></button>
+            <button data-time="nacht" aria-label="Nacht" title="Nacht" aria-pressed="false"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+          </div>
+          <a class="scroll" href="#fachgebiete"><svg aria-hidden="true"><use href="#mouse"/></svg>Landschaft erkunden</a>
+          <div class="media">
+            <button class="sound" aria-label="Naturklänge einschalten" title="Naturklänge einschalten" aria-pressed="false"><svg aria-hidden="true"><use href="#mute"/></svg></button>
+            <button class="playback" aria-label="Animation anhalten" title="Animation anhalten"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="fachgebiete" class="survey">
+      <div class="wrap duo">
+        <div class="survey-text">
+          <p class="kicker">Fachgebiete</p>
+          <h2>Was lebt auf<br> Ihrer Fläche?</h2>
+          <div class="fields">
+            <div class="subject">
+              <button data-field="0" aria-expanded="true" aria-controls="explain-0"><svg aria-hidden="true"><use href="#bird"/></svg>Brutvogelkartierung<svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <div id="explain-0" ><p>Welche Vögel brüten rund um den geplanten Windpark? Fachleute erfassen Reviere und tragen die Beobachtungen in eine Karte ein.</p><button class="underline" data-open="request-0">Gutachter dafür finden</button></div>
+            </div>
+            <div class="subject">
+              <button data-field="1" aria-expanded="false" aria-controls="explain-1"><svg aria-hidden="true"><use href="#leaf"/></svg>Biotopkartierung<svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <div id="explain-1" hidden><p>Wo endet die Mähwiese und wo beginnt der feuchte Waldrand? Eine Kartierung zeigt, welche Lebensräume auf Ihrer Fläche vorkommen.</p><button class="underline" data-open="request-1">Gutachter dafür finden</button></div>
+            </div>
+            <div class="subject">
+              <button data-field="2" aria-expanded="false" aria-controls="explain-2"><svg aria-hidden="true"><use href="#bat"/></svg>Fledermauserfassung<svg aria-hidden="true"><use href="#plus"/></svg></button>
+              <div id="explain-2" hidden><p>Welche Wege nutzen Fledermäuse bei der Jagd? Fachleute zeichnen Rufe auf und untersuchen Bäume auf mögliche Quartiere.</p><button class="underline" data-open="request-2">Gutachter dafür finden</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="diorama">
+          <div class="model" data-tool="scan">
+            <canvas id="island" tabindex="0" aria-label="3D-Landschaft. Mit den Pfeiltasten scannen, mit Umschalt- und Pfeiltaste drehen."></canvas>
+            <canvas id="survey-ink" aria-hidden="true"></canvas>
+            <div class="lens" aria-hidden="true"></div>
+            <button class="spot" data-area="1" aria-label="Biotopkartierung auf der Karte"><svg aria-hidden="true"><use href="#leaf"/></svg><span>Biotopkartierung</span></button>
+            <button class="spot" data-area="0" aria-label="Brutvogelkartierung auf der Karte"><svg aria-hidden="true"><use href="#bird"/></svg><span>Brutvogelkartierung</span></button>
+            <button class="spot" data-area="2" aria-label="Fledermauserfassung auf der Karte"><svg aria-hidden="true"><use href="#bat"/></svg><span>Fledermauserfassung</span></button>
+          </div>
+          <div class="tools" role="group" aria-label="Werkzeug">
+            <button data-tool="scan" aria-pressed="true"><svg aria-hidden="true"><use href="#scan"/></svg>Scannen</button>
+            <button data-tool="turn" aria-pressed="false"><svg aria-hidden="true"><use href="#rotate"/></svg>Drehen</button>
+          </div>
+          <p class="hint">Bewegen Sie die Lupe über das Gelände.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ablauf">
+      <div class="wrap matching">
+        <div class="match-heading">
+          <p class="kicker">So funktioniert’s</p>
+          <h2>Wann passt es?</h2>
+          <p>Ein Windpark bei Marburg braucht eine Brutvogelkartierung.<br> Welches Büro kommt infrage?</p>
+        </div>
+        <div class="connection" aria-hidden="true">
+          <div class="person"><img src="planer.webp" loading="lazy" alt=""><b>Projektentwickler</b></div>
+          <div class="bridge">
+            <div class="piece a"></div>
+            <div class="piece b"></div>
+          </div>
+          <div class="person"><img src="kartierung.webp" loading="lazy" alt=""><b>Gutachterin</b></div>
+        </div>
+        <div class="checkpoints" role="group" aria-label="Kriterien am Beispiel eines Windparks">
+          <button class="point" data-step="0" aria-pressed="false"><span><svg aria-hidden="true"><use href="#check"/></svg></span><span>Fachgebiet<b>Brutvögel</b></span></button>
+          <button class="point" data-step="1" aria-pressed="false"><span><svg aria-hidden="true"><use href="#check"/></svg></span><span>Region<b>Mittelhessen</b></span></button>
+          <button class="point" data-step="2" aria-pressed="false"><span><svg aria-hidden="true"><use href="#check"/></svg></span><span>Zeitraum<b>Frühjahr</b></span></button>
+        </div>
+        <p id="reason" aria-live="polite">Das Fachbüro hat Erfahrung mit Brutvogelkartierungen für Windparks.</p>
+        <button class="primary dark" data-open="start">Eigene Suche starten</button>
+      </div>
+    </section>
+
+    <section id="netzwerk">
+      <div class="duo wrap">
+        <div class="network-info">
+          <p class="kicker">Netzwerk</p>
+          <h2>Wer kennt sich<br>vor Ort aus?</h2>
+          <p>Erkunden Sie Beispielprojekte und passende Fachbüros in Deutschland.</p>
+          <div class="region-filters">
+            <label>Region<select id="region" aria-label="Region"></select><svg aria-hidden="true"><use href="#down"/></svg></label>
+            <label>Fachgebiet<select id="specialty" aria-label="Fachgebiet"></select><svg aria-hidden="true"><use href="#down"/></svg></label>
+          </div>
+          <article id="example" aria-live="polite">
+            <p id="sample-type"></p><h3></h3><p id="skill"></p>
+          </article>
+          <button class="primary" data-open="region"><svg aria-hidden="true"><use href="#search"/></svg>In dieser Region suchen</button>
+        </div>
+        <div class="region-figure">
+          <div id="germany" aria-label="Region auf der Deutschlandkarte wählen" role="group">
+            <svg id="map" aria-hidden="true" viewBox="0 0 500 615"></svg>
+          </div>
+          <p class="hint">Schematische Karte mit fiktiven Beispielen</p>
+        </div>
+      </div>
+    </section>
+    <section id="perspektiven" aria-label="Für wen?">
+        <div class="print">
+          <div class="by-role" role="group" aria-label="Perspektive wählen">
+            <button data-role="client" aria-pressed="true">Auftraggeber</button>
+            <button data-role="expert" aria-pressed="false">Gutachter</button>
+          </div>
+          <div class="story" aria-live="polite">
+            <h2>Wer kartiert<br>meine Fläche?</h2>
+            <p>Finden Sie Fachleute, die Ihre Region kennen und zum Projektstart Zeit haben.</p>
+            <button class="primary" data-open="client">Gutachter finden</button>
+          </div>
+        </div>
+        <div class="portrait">
+          <div class="photobook">
+            <img alt="Eine Kartiererin untersucht einen Baum im Wald." src="kartierung.webp" loading="lazy">
+            <img aria-hidden="true" alt="Ein Projektentwickler plant einen Windpark." src="planer.webp" loading="lazy">
+          </div>
+          <button class="flip" aria-label="Zur Perspektive der Gutachter wechseln"><svg><use href="#rotate"/></svg>Perspektive wechseln</button>
+        </div>
+      </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div><p class="kicker">FAQ</p><h2>Häufige Fragen</h2></div>
+        <div class="answers">
+          <details><summary>Was brauche ich für meine erste Suche?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Geben Sie das Fachgebiet, den Ort oder die Postleitzahl und einen möglichen Zeitraum an. Falls der Termin noch offen ist, wählen Sie „Flexibel“.</p></details>
+          <details><summary>Welches Fachgebiet passt zu meinem Projekt?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Für Brutreviere wählen Sie die Brutvogelkartierung. Geht es um Pflanzen und Lebensräume, starten Sie mit der Biotopkartierung. Für nächtliche Flugrouten und Quartiere wählen Sie die Fledermauserfassung. Klären Sie den genauen Untersuchungsumfang mit einem Fachbüro.</p></details>
+          <details><summary>Kann ich als Gutachter nach Aufträgen suchen?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ja. Wählen Sie „Aufträge finden“ und geben Sie an, wo und wann Sie arbeiten möchten. Das Beispiel zeigt Ihnen, wie ein passender Auftrag aussehen kann.</p></details>
+          <details><summary>Sind die angezeigten Fachbüros verfügbar?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Die Beispiele zeigen den Ablauf der Vermittlung. Die Profile und Aufträge sind fiktiv. Verfügbarkeiten werden hier noch nicht live abgefragt.</p></details>
+          <details><summary>Was passiert mit meinen Angaben?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Ihre Suche wird im Browser verarbeitet. Sie können das Ergebnis als Textdatei herunterladen. Es wird keine Anfrage verschickt.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="abschluss">
+      <div class="final-text">
+        <h2>Wer passt zu<br>Ihrem Projekt?</h2>
+        <div class="actions">
+          <button class="primary" data-open="client"><svg aria-hidden="true"><use href="#search"/></svg>Gutachter finden</button>
+          <button class="secondary" data-open="expert"><svg aria-hidden="true"><use href="#work"/></svg>Aufträge finden</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#start" aria-label="ecoMATCH Startseite"><img alt="ecoMATCH" width="1920" height="1080" src="ecoMATCH_Logo_weiss.png"></a>
+    <div><a href="#fachgebiete">Fachgebiete</a><a href="#ablauf">So funktioniert’s</a><a href="#netzwerk">Netzwerk</a><a href="#faq">FAQ</a></div>
+    <a class="underline" href="#start">Nach oben</a>
+  </footer>
+  <dialog aria-labelledby="modal-heading">
+    <button class="close" aria-label="Schließen"><svg><use href="#cross"/></svg></button>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>
